@@ -5,7 +5,7 @@ otto:
 tasks:
   whitespace:
     help: "Run whitespace linting"
-    bash: whitespace -r
+    bash: whitespace -r --check
 
   format:
     help: "Check code formatting"
